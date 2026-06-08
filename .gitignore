@@ -1,0 +1,63 @@
+# ── Python ────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+develop-eggs/
+.installed.cfg
+lib/
+lib64/
+
+# ── Virtual Environment ───────────────────────────────────
+venv/
+env/
+.env
+.venv
+ENV/
+
+# ── FastAPI / Uvicorn ─────────────────────────────────────
+*.log
+
+# ── Database ──────────────────────────────────────────────
+*.db
+*.sqlite3
+
+# ── Node / React ──────────────────────────────────────────
+node_modules/
+dist/
+build/
+.npm
+*.local
+
+# ── Vite ──────────────────────────────────────────────────
+frontend/dist/
+frontend/.vite/
+
+# ── IDE ───────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ── Secrets ───────────────────────────────────────────────
+.env
+.env.local
+.env.production
+*.pem
+*.key
+
+# ── Uploads ───────────────────────────────────────────────
+uploads/
+*.pdf
+*.docx

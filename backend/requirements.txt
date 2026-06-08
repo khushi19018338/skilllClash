@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg2-binary
+pydantic[email]
+pydantic-settings
+python-multipart
+pdfplumber
+groq
+bcrypt==4.0.1
+networkx
+crewai
+litellm
+google-api-python-client
